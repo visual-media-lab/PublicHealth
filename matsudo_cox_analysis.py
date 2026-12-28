@@ -2,13 +2,13 @@
 """Cox model and Figure 3 input data for the Matsudo mortality study.
 
 Inputs (same folder): matsudo.xlsx, matsudo_weighted_national_monthly_curve.csv
-Outputs: cox_modelD_national_fixed_coefficients.csv,
-         cox_modelD_baseline_hazard_curve.csv
+Outputs: cox_coefficients.csv
+         cox_baseline_hazard_curve.csv
 
 Time scale: days since latest vaccination; eligibility history is retained
 following the first qualifying dose. National monthly mortality is a fixed
 log-offset (coefficient 1). Breslow ties; participant-clustered sandwich SEs.
-Run plot_figure3_cox_stacked.py afterwards to reproduce Figure 3.
+Run plot_cox.py afterwards to reproduce Figure 3.
 """
 import os
 os.environ.setdefault('OPENBLAS_NUM_THREADS', '1')
